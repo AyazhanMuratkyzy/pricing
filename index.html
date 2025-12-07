@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | [Challenge Name Here]</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      background-color: grey;
+      font-family: sans-serif;
+      min-height: 100vh;
+    }
+
+    .top {
+      margin-left: 700px;
+    }
+
+    .row {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+
+
+    }
+
+    .basic {
+      width: 200px;
+      height: 250px;
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .basic span {
+      margin-left: 80px;
+    }
+
+    .basic h2 {
+      font-size: 30px;
+      margin-left: 40px;
+    }
+
+    .basic p {
+      margin-left: 30px;
+    }
+
+    .basic button {
+      background-color: hsl(238, 63%, 64%);
+      color: white;
+      width: 200px;
+      height: 30px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .professional {
+      width: 200px;
+      height: 280px;
+      background-color: hsl(238, 63%, 64%);
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .professional span {
+      margin-left: 80px;
+    }
+
+
+
+
+    .professional button {
+      background-color: white;
+      color: hsl(238, 63%, 64%);
+      width: 200px;
+      height: 30px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .master {
+      width: 200px;
+      height: 250px;
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .master span {
+      margin-left: 80px;
+    }
+
+    .master h2 {
+      font-size: 30px;
+      margin-left: 40px;
+    }
+
+    .master p {
+      margin-left: 30px;
+    }
+
+    .master button {
+      background-color: hsl(238, 63%, 64%);
+      color: white;
+      width: 200px;
+      height: 30px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .border p {
+      border-bottom: 1px solid hsl(232, 13%, 33%);
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      margin-top: 100px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top">
+    <h1>Our Pricing</h1>
+    <div class="row">
+      <p>Annually</p>
+      <p>Annually</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="basic">
+      <span><strong>Basic</strong></span>
+      <h2>&dollar;19.99</h2>
+      <div class="border">
+        <p>500 GB Storage</p>
+        <p>2 Users Allowed</p>
+        <p>Send up to 3 GB</p>
+      </div>
+      <button>Learn More</button>
+    </div>
+    <div class="professional">
+      <span><strong>Professional</strong></span>
+      <h2>&dollar;24.99</h2>
+      <div class="border">
+        <p>1 TB Storage</p>
+        <p>5 Users Allowed</p>
+        <p>Send up to 10 GB</p>
+      </div>
+      <button>Learn More</button>
+    </div>
+    <div class="master">
+      <span><strong>Master</strong></span>
+      <h2>&dollar;39.99</h2>
+      <div class="border">
+        <p>2 TB Storage</p>
+        <p>10 Users Allowed</p>
+        <p>Send up to 20 GB</p>
+      </div>
+      <button>Learn More</button>
+    </div>
+  </div>
+</body>
+
+</html>
